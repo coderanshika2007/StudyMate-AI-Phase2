@@ -24,6 +24,7 @@ A gamified study and student-life planner for school and college students.
 ## Setup
 
 1. Install dependencies:
+
    ```bash
    npm install
    npm run install:all
